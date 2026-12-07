@@ -4,10 +4,14 @@
 <title>Gage's reading list</title>
 <link>https://www.gagenewman.com/</link>
 <description>Latest books read</description>
+<item><title>The glass bead game ★★★★</title>
+<pubDate>Sun, 06 Dec 2026 22:44:00 -0500</pubDate>
+<!-- https://time.now/tool/rfc-2822-converter/ -->
+<description>A re-read; I again found this book so calming. Its theology is surprisingly similar to Tolstoy’s, but more meditation-focused. It’s hard for me to say what this book is “about,” but it feels eternally relevant. One interesting note: there are no named women characters in this entire book!</description><link>gagenewman.com/</link>
+<guid isPermaLink='false'>12/6/26</guid></item>
 <item>
 <title>Walk in the light and twenty three tales ★★</title>
 <pubDate>Sun, 15 Nov 2026 21:38:00 -0500</pubDate>
-<!-- https://time.now/tool/rfc-2822-converter/ -->
 <description>Very Tolstoyan, unsurprisingly I guess. Most of the stories are too didactic, explaining and arguing for his flavor of peasant Christianity, but the most interesting one shows his anarchist vision as well (The story of Ivan the fool).</description>
 <link>gagenewman.com/</link>
 <guid isPermaLink='false'>11/15/26</guid>
@@ -39,20 +43,6 @@
 <description>A strange novel, unlike most other things I’ve read but maybe most similar to Infinite Jest and A Little Life; I liked those better than this. About Iran, AA and recovery, creating a world with your friends.</description>
 <link>gagenewman.com/</link>
 <guid isPermaLink='false'>10/28/26</guid>
-</item>
-<item>
-<title>History of the world in bite-sized chunks ★★</title>
-<pubDate>Mon, 12 Oct 2026 23:01:00 -0400</pubDate>
-<description>A pretty good summary of “the history of civilization” that seems to want credit for including African and American history. Eventually I realized it was British and its view of history suddenly made sense (e.g., Charles Martel “saving” Europe from Islam, mentioning Scottish explorers of Africa, &c.).</description>
-<link>gagenewman.com/</link>
-<guid isPermaLink='false'>10/12/26</guid>
-</item>
-<item>
-<title>Admiral Hornblower in the West Indies ★★★</title>
-<pubDate>Sun, 11 Oct 2026 23:06:00 -0400</pubDate>
-<description>A series of largely disconnected stories of Hornblower’s escapades in, yes, the West Indies. Overall, my review of the hornblower series is that they are marvelously fun, pretty historically and logistically accurate, and 100% British propaganda.</description>
-<link>gagenewman.com/</link>
-<guid isPermaLink="false">10/11/26</guid>
 </item>
 </channel>
 </rss>
