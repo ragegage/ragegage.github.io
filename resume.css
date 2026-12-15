@@ -156,5 +156,5 @@ img {
 
 #travel_map {
     width: 100%;
-    height: 160px;
+    min-height: 160px;
 }
